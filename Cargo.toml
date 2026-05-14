@@ -30,6 +30,7 @@ members = [
     "tools/scxtop",
     "tools/vmlinux_docify",
     "tools/xtask",
+    "tests/scx_ktstr",
 ]
 resolver = "2"
 

@@ -1,0 +1,6 @@
+[test-groups.ktstr]
+max-threads = 32
+
+[[profile.default.overrides]]
+filter = "package(scx_ktstr)"
+test-group = "ktstr"
